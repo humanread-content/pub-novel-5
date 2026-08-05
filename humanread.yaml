@@ -1,0 +1,633 @@
+version: 1
+title: '西遊記全本 · Journey to the West: Complete Bilingual Edition'
+slug: journey-to-the-west-complete-bilingual-edition-b5bd9a
+summary: 吳承恩《西遊記》一百回繁體中文原文與完整英文新譯。中文底本取自中文維基文庫公版文本；英文由 GPT-5.3-Codex-Spark 輔助逐段翻譯，保留詩詞、對話、敘事與回末承接。此為
+  AI 輔助新譯初版，非學術校勘本，亦非既有英譯重製。
+cover_color: '#7A1F1F'
+author: Humanread Founder
+metadata:
+  age_rating: teen
+  content_warnings: 奇幻暴力、死亡與食人威脅、少量性／婚戀情節
+  language: zh-Hant
+  primary_genre: adventure
+  secondary_genre: fantasy
+  serial_status: completed
+  tags:
+  - 西遊記
+  - Journey to the West
+  - 吳承恩
+  - 中英雙語
+  - Chinese classics
+  - 完整英譯
+  - 公版原著
+  warning_level: moderate
+translation: null
+chapters:
+- id: 137
+  title: '第一回　靈根育孕源流出 心性修持大道生｜Chapter 1: The spiritual root matures and its source
+    flows forth; the cultivation of heart and nature gives birth to the Great Way.'
+  position: 1
+  file: chapters/0001-137.html
+  format: sanitized-html
+- id: 138
+  title: '第二回　悟徹菩提真妙理　斷魔歸本合元神｜Chapter 2: The true and wondrous principle of Bodhi
+    is fully understood; demons are cut off and restored to the primal spirit.'
+  position: 2
+  file: chapters/0002-138.html
+  format: sanitized-html
+- id: 139
+  title: '第三回　四海千山皆拱伏　九幽十類盡除名｜Chapter 3: All under heaven and a thousand peaks submit
+    in submission; in nine abysses and ten realms the evil names are erased.'
+  position: 3
+  file: chapters/0003-139.html
+  format: sanitized-html
+- id: 140
+  title: '第四回　官封弼馬心何足　名注齊天意未寧｜Chapter 4: What worth is an official horse-tamer’s seal?
+    The title “Equal to Heaven” still leaves his mind at restlessness.'
+  position: 4
+  file: chapters/0004-140.html
+  format: sanitized-html
+- id: 141
+  title: '第五回　亂蟠桃大聖偷丹　反天宮諸神捉怪｜Chapter 5: The Great Sage stirs chaos in the Peach Garden
+    and steals the elixir; he rebellions in Heaven while the gods seek to seize the
+    demon.'
+  position: 5
+  file: chapters/0005-141.html
+  format: sanitized-html
+- id: 142
+  title: '第六回　觀音赴會問原因　小聖施威降大聖｜Chapter 6: Guanyin attends the celestial gathering to
+    ask why; the young sage shows wondrous might and subdues the Great Sage.'
+  position: 6
+  file: chapters/0006-142.html
+  format: sanitized-html
+- id: 143
+  title: '第七回　八卦爐中逃大聖　五行山下定心猿｜Chapter 7: Wukong escapes the Eight-Trigram Furnace;
+    beneath Five-Element Mountain the monkey sets his mind in stillness.'
+  position: 7
+  file: chapters/0007-143.html
+  format: sanitized-html
+- id: 144
+  title: '第八回　我佛造經傳極樂　觀音奉旨上長安｜Chapter 8: The Buddha establishes the scriptural order
+    of the Western bliss realm; Guanyin obeys the command and ascends to Chang’an.'
+  position: 8
+  file: chapters/0008-144.html
+  format: sanitized-html
+- id: 145
+  title: '第九回　陳光蕊赴任逢災　江流僧復讎報本｜Chapter 9: Chen Guangrui meets disaster in his post;
+    monk Jiangliu returns and avenges the old bond.'
+  position: 9
+  file: chapters/0009-145.html
+  format: sanitized-html
+- id: 146
+  title: '第十回　老龍王拙計犯天條　魏丞相遺書託冥吏｜Chapter 10: The Old Dragon King’s clumsy scheme breaks
+    Heaven’s law; Chancellor Wei entrusts his final letter to the netherworld clerk.'
+  position: 10
+  file: chapters/0010-146.html
+  format: sanitized-html
+- id: 147
+  title: '第十一回　遊地府太宗還魂　進瓜果劉全續配｜Chapter 11: Tang Taizong visits the underworld and
+    returns to life; gifts of melons and gourds carry Liu Quan onward in his marriage
+    fate.'
+  position: 11
+  file: chapters/0011-147.html
+  format: sanitized-html
+- id: 148
+  title: '第十二回　唐王秉誠修大會　觀音顯聖化金蟬｜Chapter 12: King Tang keeps faith through a solemn
+    great assembly; Guanyin reveals her holiness and transforms the Golden Cicada.'
+  position: 12
+  file: chapters/0012-148.html
+  format: sanitized-html
+- id: 149
+  title: '第十三回　陷虎穴金星解厄　雙叉嶺伯欽留僧｜Chapter 13: Into Tiger-Nest Grotto, Venus rescues him
+    from calamity; at Shuangcha Ridge, Master Beqin holds the monk.'
+  position: 13
+  file: chapters/0013-149.html
+  format: sanitized-html
+- id: 150
+  title: '第十四回　心猿歸正　六賊無蹤｜Chapter 14: The Mind-Monkey returns to rectitude; the six
+    thieves leave no trace.'
+  position: 14
+  file: chapters/0014-150.html
+  format: sanitized-html
+- id: 151
+  title: '第十五回　蛇盤山諸神暗佑　鷹愁澗意馬收韁｜Chapter 15: At Snake-Coiled Mountain the gods give
+    secret aid; at Eagle’s-Mourning Ravine the unbridled horse of intention is reined.'
+  position: 15
+  file: chapters/0015-151.html
+  format: sanitized-html
+- id: 152
+  title: '第十六回　觀音院僧謀寶貝　黑風山怪竊袈裟｜Chapter 16: The abbots at Guanyin Monastery scheme
+    for precious jewels; in Black Wind Mountain a fiend steals the monk’s robe.'
+  position: 16
+  file: chapters/0016-152.html
+  format: sanitized-html
+- id: 153
+  title: '第十七回　孫行者大鬧黑風山　觀世音收伏熊羆怪｜Chapter 17: Sun Wukong storms Black Wind Mountain;
+    Guanyin then subdues the bear-and-lion demon.'
+  position: 17
+  file: chapters/0017-153.html
+  format: sanitized-html
+- id: 154
+  title: '第十八回　觀音院唐僧脫難　高老莊大聖除魔｜Chapter 18: At Guanyin’s monastery Tang Monk is delivered
+    from danger; Elder Gao of the Gao Manor exorcises the demon.'
+  position: 18
+  file: chapters/0018-154.html
+  format: sanitized-html
+- id: 155
+  title: '第十九回　雲棧洞悟空收八戒　浮屠山玄奘受心經｜Chapter 19: In Yunchan Cave Wukong takes Pigsy in;
+    on Buddha-Pagoda Mountain Xuanzang receives the Heart Sutra.'
+  position: 19
+  file: chapters/0019-155.html
+  format: sanitized-html
+- id: 156
+  title: '第二十回　黃風嶺唐僧有難　半山中八戒爭先｜Chapter 20: Tang Monk meets peril at Yellow-Wind Ridge;
+    at Half-Mountain Pigsy jostles ahead to the fore.'
+  position: 20
+  file: chapters/0020-156.html
+  format: sanitized-html
+- id: 157
+  title: '第二十一回　護法設莊留大聖　須彌靈吉定風魔｜Chapter 21: The Dharma-Protector sets a camp to hold
+    the Great Sage; Lingji of Mount Sumeru restrains the wind demon.'
+  position: 21
+  file: chapters/0021-157.html
+  format: sanitized-html
+- id: 158
+  title: '第二十二回　八戒大戰流沙河　木叉奉法收悟淨｜Chapter 22: Pigsy wages battle at Flowing-Sand River;
+    a wood-guardian monk receives Wujing under the Dharma.'
+  position: 22
+  file: chapters/0022-158.html
+  format: sanitized-html
+- id: 159
+  title: '第二十三回　三藏不忘本　四聖試禪心｜Chapter 23: Tripitaka never forgets his origin; the Four
+    Holy Ones test the mind of Chan.'
+  position: 23
+  file: chapters/0023-159.html
+  format: sanitized-html
+- id: 160
+  title: '第二十四回　萬壽山大仙留故友　五莊觀行者竊人參｜Chapter 24: Immortal Zhenyuan of Wanshou Mountain
+    detains an old companion; at Wuzhuang Monastery the Wanderer steals people’s ginseng.'
+  position: 24
+  file: chapters/0024-160.html
+  format: sanitized-html
+- id: 161
+  title: '第二十五回　鎮元仙趕捉取經僧　孫行者大鬧五莊觀｜Chapter 25: Zhenyuan captures the scripture-seeker
+    in a pursuit; Sun Wukong later wreaks havoc in Wuzhuang Monastery.'
+  position: 25
+  file: chapters/0025-161.html
+  format: sanitized-html
+- id: 162
+  title: '第二十六回　孫悟空三島求方　觀世音甘泉活樹｜Chapter 26: Wukong sails the Three Islands in search
+    of methods; Guanyin of Sweet-Spring revives a dying tree.'
+  position: 26
+  file: chapters/0026-162.html
+  format: sanitized-html
+- id: 163
+  title: '第二十七回　屍魔三戲唐三藏　聖僧恨逐美猴王｜Chapter 27: A corpse demon toys with Tripitaka three
+    times; the saintly monk regrets the Beautiful Monkey King.'
+  position: 27
+  file: chapters/0027-163.html
+  format: sanitized-html
+- id: 164
+  title: '第二十八回　花果山群妖聚義　黑松林三藏逢魔｜Chapter 28: At Flower-Fruit Mountain the demons band
+    together in fellowship; in Black Pine Forest Tang Monk encounters a fiend.'
+  position: 28
+  file: chapters/0028-164.html
+  format: sanitized-html
+- id: 165
+  title: '第二十九回　脫難江流來國土　承恩八戒轉山林｜Chapter 29: Rescue in the river-realm relieves Tang
+    Monk’s distress; in gratitude Pigsy turns through the mountain-woods.'
+  position: 29
+  file: chapters/0029-165.html
+  format: sanitized-html
+- id: 166
+  title: '第三十回　邪魔侵正法　意馬憶心猿｜Chapter 30: An evil demon invades the true Dharma; the
+    wayward horse of intention remembers the Mind-Monkey.'
+  position: 30
+  file: chapters/0030-166.html
+  format: sanitized-html
+- id: 167
+  title: '第三十一回　豬八戒義激猴王　孫行者智降妖怪｜Chapter 31: Pigsy’s righteous fervor rouses the Monkey
+    King; Wukong with wit subdues the demon.'
+  position: 31
+  file: chapters/0031-167.html
+  format: sanitized-html
+- id: 168
+  title: '第三十二回　平頂山功曹傳信　蓮花洞木母逢災｜Chapter 32: The registrar of Pingding Mountain sends
+    word; in Lotus Cave Mother Mu meets calamity.'
+  position: 32
+  file: chapters/0032-168.html
+  format: sanitized-html
+- id: 169
+  title: '第三十三回　外道迷真性　元神助本心｜Chapter 33: Heterodox teachings confuse true nature; the
+    primal spirit restores the original mind.'
+  position: 33
+  file: chapters/0033-169.html
+  format: sanitized-html
+- id: 170
+  title: '第三十四回　魔王巧算困心猿　大聖騰挪騙寶貝｜Chapter 34: The Demon King’s subtle stratagems entrap
+    the Mind-Monkey; the Great Sage shifts forms and steals the holy treasure.'
+  position: 34
+  file: chapters/0034-170.html
+  format: sanitized-html
+- id: 171
+  title: '第三十五回　外道施威欺正性　心猿獲寶伏邪魔｜Chapter 35: Heresy exerts power to deceive true nature;
+    the Mind-Monkey gains the treasure and subdues the fiend.'
+  position: 35
+  file: chapters/0035-171.html
+  format: sanitized-html
+- id: 172
+  title: '第三十六回　心猿正處諸緣伏　劈破傍門見月明｜Chapter 36: The Mind-Monkey faces all conditions aright;
+    splitting open the side-gate, he sees the moonlit light.'
+  position: 36
+  file: chapters/0036-172.html
+  format: sanitized-html
+- id: 173
+  title: '第三十七回　鬼王夜謁唐三藏　悟空神化引嬰兒｜Chapter 37: At night a ghost-king visits Tripitaka;
+    Wukong’s divination draws forth the hidden child.'
+  position: 37
+  file: chapters/0037-173.html
+  format: sanitized-html
+- id: 174
+  title: '第三十八回　嬰兒問母知邪正　金木參玄見假真｜Chapter 38: The infant questions its mother to discern
+    right from wrong; Jinmu and Canyuan perceive falsehood from truth.'
+  position: 38
+  file: chapters/0038-174.html
+  format: sanitized-html
+- id: 175
+  title: '第三十九回　一粒丹砂天上得　三年故主世間生｜Chapter 39: A single grain of cinnabar comes from
+    Heaven; the former lord from three years is reborn in the world.'
+  position: 39
+  file: chapters/0039-175.html
+  format: sanitized-html
+- id: 176
+  title: '第四十回　嬰兒戲化禪心亂　猿馬刀圭木母空｜Chapter 40: The child’s capering in illusion upsets
+    Chan-mind; the monkey-horse trick and Mother Mu are left in disarray.'
+  position: 40
+  file: chapters/0040-176.html
+  format: sanitized-html
+- id: 177
+  title: '第四十一回　心猿遭火敗　木母被魔擒｜Chapter 41: The Mind-Monkey is defeated by fire; Mother
+    Mu is captured by demons.'
+  position: 41
+  file: chapters/0041-177.html
+  format: sanitized-html
+- id: 178
+  title: '第四十二回　大聖慇懃拜南海　觀音慈善縛紅孩｜Chapter 42: The Great Sage repeatedly bows in devotion
+    at the South Sea; Guanyin mercifully binds the Red Boy.'
+  position: 42
+  file: chapters/0042-178.html
+  format: sanitized-html
+- id: 179
+  title: '第四十三回　黑河妖孽擒僧去　西洋龍子捉鼉回｜Chapter 43: A fiend of the Black River carries off
+    the monk; the Dragon Son of the Western Sea returns with the tortoise demon.'
+  position: 43
+  file: chapters/0043-179.html
+  format: sanitized-html
+- id: 180
+  title: '第四十四回　法身元運逢車力　心正妖邪度脊關｜Chapter 44: The Dharma-body’s primal movement meets
+    the power of the carriage; the pure mind guides demon and man through the Spine
+    Pass.'
+  position: 44
+  file: chapters/0044-180.html
+  format: sanitized-html
+- id: 181
+  title: '第四十五回　三清觀大聖留名　車遲國猴王顯法｜Chapter 45: In the Three-Pristines Temple the Great
+    Sage leaves his mark; in Chechi Kingdom the Monkey King makes the Dharma manifest.'
+  position: 45
+  file: chapters/0045-181.html
+  format: sanitized-html
+- id: 182
+  title: '第四十六回　外道弄強欺正法　心猿顯聖滅諸邪｜Chapter 46: Heterodox force blusters against the true
+    Dharma; the Mind-Monkey reveals its sanctity and destroys all evil.'
+  position: 46
+  file: chapters/0046-182.html
+  format: sanitized-html
+- id: 183
+  title: '第四十七回　聖僧夜阻通天水　金木垂慈救小童｜Chapter 47: The holy pilgrim blocks the passage to
+    Heaven’s water by night; Mother Mu of Gold and Wood saves the small child by compassion.'
+  position: 47
+  file: chapters/0047-183.html
+  format: sanitized-html
+- id: 184
+  title: '第四十八回　魔弄寒風飄大雪　僧思拜佛履層冰｜Chapter 48: A demon stirs bitter wind and drives down
+    great snow; the monk, in worship, walks on layered ice to Buddha.'
+  position: 48
+  file: chapters/0048-184.html
+  format: sanitized-html
+- id: 185
+  title: '第四十九回　三藏有災沉水宅　觀音救難現魚籃｜Chapter 49: Tripitaka meets disaster and sinks into
+    a water-house; Guanyin appears in a fish-basket to save him.'
+  position: 49
+  file: chapters/0049-185.html
+  format: sanitized-html
+- id: 186
+  title: '第五十回　情亂性從因愛慾　神昏心動遇魔頭｜Chapter 50: Passion confuses nature through lust and
+    desire; the spirit grows dim, and the heart stirs upon a demon lord.'
+  position: 50
+  file: chapters/0050-186.html
+  format: sanitized-html
+- id: 187
+  title: '第五十一回　心猿空用千般計　水火無功難煉魔｜Chapter 51: The Mind-Monkey wastes a thousand plans;
+    water and fire cannot fully temper the demon.'
+  position: 51
+  file: chapters/0051-187.html
+  format: sanitized-html
+- id: 188
+  title: '第五十二回　悟空大鬧金兜洞　如來暗示主人公｜Chapter 52: Wukong wreaks havoc in Gold-Dome Cave;
+    Buddha Shakyamuni hints at the true hero.'
+  position: 52
+  file: chapters/0052-188.html
+  format: sanitized-html
+- id: 189
+  title: '第五十三回　禪主吞餐懷鬼孕　黃婆運水解邪胎｜Chapter 53: The Zen master swallows a meal and bears
+    a ghost-born conception; the Yellow Crone brings forth water to undo the evil
+    fetus.'
+  position: 53
+  file: chapters/0053-189.html
+  format: sanitized-html
+- id: 190
+  title: '第五十四回　法性西來逢女國　心猿定計脫煙花｜Chapter 54: Dharma-Nature comes from the west to the
+    Woman-kingdom; the Mind-Monkey devises a way to escape the smoke and blossoms.'
+  position: 54
+  file: chapters/0054-190.html
+  format: sanitized-html
+- id: 191
+  title: '第五十五回　色邪淫戲唐三藏　性正修持不壞身｜Chapter 55: Lustful illusion seduces Tripitaka; steadfast
+    nature keeps his practice from breaking.'
+  position: 55
+  file: chapters/0055-191.html
+  format: sanitized-html
+- id: 192
+  title: '第五十六回　神狂誅草寇　道迷放心猿｜Chapter 56: Divine frenzy executes the bandits; way-lost
+    thought lets the Mind-Monkey wander astray.'
+  position: 56
+  file: chapters/0056-192.html
+  format: sanitized-html
+- id: 193
+  title: '第五十七回　真行者落伽山訴苦　假猴王水簾洞謄文｜Chapter 57: The True Pilgrim voices complaint on
+    Loka Mountain; the false Monkey King copies out petitions in Water-curtain Cave.'
+  position: 57
+  file: chapters/0057-193.html
+  format: sanitized-html
+- id: 194
+  title: '第五十八回　二心攪亂大乾坤　一體難修真寂滅｜Chapter 58: Two hearts trouble Heaven and earth; one
+    body finds it hard to realize perfect silent nirvana.'
+  position: 58
+  file: chapters/0058-194.html
+  format: sanitized-html
+- id: 195
+  title: '第五十九回　唐三藏路阻火焰山　孫行者一調芭蕉扇｜Chapter 59: Tripitaka is blocked on the Fire-Fire
+    Mountain road; Wukong adjusts the Banana-Fiber Fan once.'
+  position: 59
+  file: chapters/0059-195.html
+  format: sanitized-html
+- id: 196
+  title: '第六十回　牛魔王罷戰赴華筵　孫行者二調芭蕉扇｜Chapter 60: Ox Demon King ends his war and goes to
+    the imperial banquet; Wukong adjusts the Banana-Fiber Fan twice.'
+  position: 60
+  file: chapters/0060-196.html
+  format: sanitized-html
+- id: 197
+  title: '第六十一回　豬八戒助力破魔王　孫行者三調芭蕉扇｜Chapter 61: Pigsy lends strength to defeat the Demon
+    King; Wukong adjusts the Banana-Fiber Fan a third time.'
+  position: 61
+  file: chapters/0061-197.html
+  format: sanitized-html
+- id: 198
+  title: '第六十二回　滌垢洗心惟掃塔　縛魔歸主乃修身｜Chapter 62: Washing away stains purifies the heart
+    as one sweeps a tower; binding the demon and returning him to his master is true
+    self-cultivation.'
+  position: 62
+  file: chapters/0062-198.html
+  format: sanitized-html
+- id: 199
+  title: '第六十三回　二僧蕩怪鬧龍宮　群聖除邪獲寶貝｜Chapter 63: Two monks and their master trouble the
+    Dragon Palace with a demon hunt; all holy ones exorcise evil and win the treasure.'
+  position: 63
+  file: chapters/0063-199.html
+  format: sanitized-html
+- id: 200
+  title: '第六十四回　荊棘嶺悟能努力　木仙庵三藏談詩｜Chapter 64: On Thicket Ridge Wuneng strives with all
+    his might; at the Wood-Immortal Hermitage Tripitaka converses on verse.'
+  position: 64
+  file: chapters/0064-200.html
+  format: sanitized-html
+- id: 201
+  title: '第六十五回　妖邪假設小雷音　四眾皆遭大厄難｜Chapter 65: A demon falsehood feigns a Little Leiyin
+    rite; all four companions fall into grave misfortune.'
+  position: 65
+  file: chapters/0065-201.html
+  format: sanitized-html
+- id: 202
+  title: '第六十六回　諸神遭毒手　彌勒縛妖魔｜Chapter 66: The gods all suffer cruel harm; Maitreya binds
+    the demons.'
+  position: 66
+  file: chapters/0066-202.html
+  format: sanitized-html
+- id: 203
+  title: '第六十七回　拯救駝羅禪性穩　脫離穢污道心清｜Chapter 67: Saving Tuo’luo restores a stable Chan
+    nature; released from defilement, his way-mind grows clear.'
+  position: 67
+  file: chapters/0067-203.html
+  format: sanitized-html
+- id: 204
+  title: '第六十八回　朱紫國唐僧論前世　孫行者施為三折肱｜Chapter 68: In Zhuzi Kingdom Tripitaka debates past
+    lives; Wukong performs three transformations, breaking a limb in service.'
+  position: 68
+  file: chapters/0068-204.html
+  format: sanitized-html
+- id: 205
+  title: '第六十九回　心主夜間修藥物　君王筵上論妖邪｜Chapter 69: The Heart-Lord compounds medicine by night;
+    at court banquet the sovereign debates demons and evil spirits.'
+  position: 69
+  file: chapters/0069-205.html
+  format: sanitized-html
+- id: 206
+  title: '第七十回　妖魔寶放煙沙火　悟空計盜紫金鈴｜Chapter 70: The demon’s treasure sends out smoke and
+    sand fire; Wukong plans the theft of the Purple-Gold Bell.'
+  position: 70
+  file: chapters/0070-206.html
+  format: sanitized-html
+- id: 207
+  title: '第七十一回　行者假名降怪犼　觀音現像伏妖王｜Chapter 71: Wukong assumes a false name to subdue
+    a monster hound; Guanyin manifests and compels the demon king.'
+  position: 71
+  file: chapters/0071-207.html
+  format: sanitized-html
+- id: 208
+  title: '第七十二回　盤絲洞七情迷本　濯垢泉八戒忘形｜Chapter 72: In Spindle-Silk Cave seven emotions cloud
+    the root mind; at Woguo Spring Pigsy forgets himself.'
+  position: 72
+  file: chapters/0072-208.html
+  format: sanitized-html
+- id: 209
+  title: '第七十三回　情因舊恨生災毒　心主遭魔幸破光｜Chapter 73: Old grudges give rise to calamity and
+    poison; the Mind-Master is beset by a demon yet escapes in good fortune.'
+  position: 73
+  file: chapters/0073-209.html
+  format: sanitized-html
+- id: 210
+  title: '第七十四回　長庚傳報魔頭狠　行者施為變化能｜Chapter 74: Chang-keng reports the ferocity of the
+    demon lord; Wukong’s transformations reveal their full power.'
+  position: 74
+  file: chapters/0074-210.html
+  format: sanitized-html
+- id: 211
+  title: '第七十五回　心猿鑽透陰陽體　魔主還歸大道真｜Chapter 75: The Mind-Monkey penetrates yin and yang
+    forms; the demon lord returns at last to the Great Truth.'
+  position: 75
+  file: chapters/0075-211.html
+  format: sanitized-html
+- id: 212
+  title: '第七十六回　心神居舍魔歸性　木母同降怪體真｜Chapter 76: The mind-spirit abides in its true dwelling
+    and demons return to nature; Mother Mu descends with the monster to reveal their
+    real form.'
+  position: 76
+  file: chapters/0076-212.html
+  format: sanitized-html
+- id: 213
+  title: '第七十七回　　群魔欺本性 一體拜真如｜Chapter 77: Demons conspire against innate nature; in
+    one-body vision one bows to true suchness.'
+  position: 77
+  file: chapters/0077-213.html
+  format: sanitized-html
+- id: 214
+  title: '第七十八回　比丘憐子遣陰神　金殿識魔談道德｜Chapter 78: The bhikkhu, pitying the child, dispatches
+    a shadow-spirit; in the Golden Hall he discerns demons and speaks of Dharma ethics.'
+  position: 78
+  file: chapters/0078-214.html
+  format: sanitized-html
+- id: 215
+  title: '第七十九回　尋洞擒妖逢老壽　當朝正主救嬰兒｜Chapter 79: Seeking the cave, they capture a demon
+    and meet Lord Laoshou; in the king’s court the child is rescued.'
+  position: 79
+  file: chapters/0079-215.html
+  format: sanitized-html
+- id: 216
+  title: '第八十回　姹女育陽求配偶　心猿護主識妖邪｜Chapter 80: A lustful girl seeks a virile husband;
+    the Mind-Monkey guards his lord and discerns demon from the true.'
+  position: 80
+  file: chapters/0080-216.html
+  format: sanitized-html
+- id: 217
+  title: '第八十一回　鎮海寺心猿知怪　黑松林三眾尋師｜Chapter 81: At Zhenhai Monastery the Mind-Monkey foresees
+    a fiend; in Black Pine Forest the three pilgrims seek their master.'
+  position: 81
+  file: chapters/0081-217.html
+  format: sanitized-html
+- id: 218
+  title: '第八十二回　姹女求陽　元神護道｜Chapter 82: The lustful maid seeks Yang energy; the primordial
+    spirit defends the Way.'
+  position: 82
+  file: chapters/0082-218.html
+  format: sanitized-html
+- id: 219
+  title: '第八十三回　心猿識得丹頭　姹女還歸本性｜Chapter 83: The Mind-Monkey finds the cinnabar-seed
+    source; the lust-maid returns to her own nature.'
+  position: 83
+  file: chapters/0083-219.html
+  format: sanitized-html
+- id: 220
+  title: '第八十四回　難滅伽持圓大覺　法王成正體天然｜Chapter 84: The inextinguishable vow brings completion
+    of Great Awakening; Dharma King comes to right form in his own nature.'
+  position: 84
+  file: chapters/0084-220.html
+  format: sanitized-html
+- id: 221
+  title: '第八十五回　心猿妒木母　魔主計吞禪｜Chapter 85: The Mind-Monkey envies Mother Mu; the demon
+    lord calculates how to swallow Chan.'
+  position: 85
+  file: chapters/0085-221.html
+  format: sanitized-html
+- id: 222
+  title: '第八十六回　木母助威征怪物　金公施法滅妖邪｜Chapter 86: Mother Mu lends force to conquer monsters;
+    Lord Gold casts spells and destroys evil.'
+  position: 86
+  file: chapters/0086-222.html
+  format: sanitized-html
+- id: 223
+  title: '第八十七回　鳳仙郡冒天致旱　孫大聖勸善施霖｜Chapter 87: The county of Fengxian is blamed for Heaven-sent
+    drought; Great Sage Sun urges merit and sends down rain.'
+  position: 87
+  file: chapters/0087-223.html
+  format: sanitized-html
+- id: 224
+  title: '第八十八回　禪到玉華施法會　心猿木土授門人｜Chapter 88: The Chan rite at Yuhua is convened for
+    transformation; the Mind-Monkey and Mu-Tu appoint disciples.'
+  position: 88
+  file: chapters/0088-224.html
+  format: sanitized-html
+- id: 225
+  title: '第八十九回　黃獅精虛設釘鈀宴　金木土計鬧豹頭山｜Chapter 89: The Yellow Lion spirit feigns a pin-and-bolt
+    feast; Gold-Wood-Tu stirs uproar at Leopard-Head Mountain.'
+  position: 89
+  file: chapters/0089-225.html
+  format: sanitized-html
+- id: 226
+  title: '第九十回　師獅授受同歸一　盜道纏禪靜九靈｜Chapter 90: The Lion Master grants and receives in
+    unity; the thief on the path entangles nine spirits in stillness.'
+  position: 90
+  file: chapters/0090-226.html
+  format: sanitized-html
+- id: 227
+  title: '第九十一回　金平府元夜觀燈　玄英洞唐僧供狀｜Chapter 91: At Jinping Prefecture a New-Year lantern
+    rite is seen; in Xuanying Cave Tripitaka submits his memorial.'
+  position: 91
+  file: chapters/0091-227.html
+  format: sanitized-html
+- id: 228
+  title: '第九十二回　三僧大戰青龍山　四星挾捉犀牛怪｜Chapter 92: Three monks battle together on Green Dragon
+    Mountain; Four Stars seize the rhinoceros demon.'
+  position: 92
+  file: chapters/0092-228.html
+  format: sanitized-html
+- id: 229
+  title: '第九十三回　給孤園問古談因　天竺國朝王遇偶｜Chapter 93: In Geiguyuan they question antiquity and
+    speak of causes; in Tianzhu kingly court, the ruler meets his destined mate.'
+  position: 93
+  file: chapters/0093-229.html
+  format: sanitized-html
+- id: 230
+  title: '第九十四回　四僧宴樂御花園　一怪空懷情慾喜｜Chapter 94: Four monks feast in the imperial flower
+    garden; one monster clings inwardly to lust and joy.'
+  position: 94
+  file: chapters/0094-230.html
+  format: sanitized-html
+- id: 231
+  title: '第九十五回　假合真形擒玉兔　真陰歸正會靈元｜Chapter 95: False and true forms are joined, and the
+    Jade Rabbit is caught; True Yin returns to the right path at Lingyuan.'
+  position: 95
+  file: chapters/0095-231.html
+  format: sanitized-html
+- id: 232
+  title: '第九十六回　寇員外喜待高僧　唐長老不貪富貴｜Chapter 96: Magistrate Kou receives the High Monk
+    with joy; Tang Elder refuses to crave wealth and rank.'
+  position: 96
+  file: chapters/0096-232.html
+  format: sanitized-html
+- id: 233
+  title: '第九十七回　金酬外護遭魔蟄　聖顯幽魂救本原｜Chapter 97: A gold gratuity sent by outer guards is
+    met with demon ambush; the holy manifestation of a hidden spirit rescues the original
+    root.'
+  position: 97
+  file: chapters/0097-233.html
+  format: sanitized-html
+- id: 234
+  title: '第九十八回　猿熟馬馴方脫殼　功成行滿見真如｜Chapter 98: A monkey can ripen only when the horse
+    is fully tamed and the shell left behind; work fulfilled, the Way is complete.'
+  position: 98
+  file: chapters/0098-234.html
+  format: sanitized-html
+- id: 235
+  title: '第九十九回　九九數完魔剗盡　三三行滿道歸根｜Chapter 99: When ninety-nine reckonings are complete,
+    all demons are cut down; when three-by-three are complete, the Way returns to
+    its root.'
+  position: 99
+  file: chapters/0099-235.html
+  format: sanitized-html
+- id: 236
+  title: '第一百回　徑回東土　五聖成真｜Chapter 100: The road turns directly home to the Eastern
+    Lands; the Five Saints become the True Ones.'
+  position: 100
+  file: chapters/0100-236.html
+  format: sanitized-html
